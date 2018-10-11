@@ -6,7 +6,7 @@ The Asset Protocol is implemented and awaits activation. As a community let's ha
 
 Medici Ventures is dedicated to the success of this release and is offering a Bug Bounty for the discovery of eligible defects. 
 
-A panel of five members will evaluate and approve bug reports submitted through GitHub issues. The submitted issues that are found to be a critical consensus or chain forking defect will be eligible to receive 100,000 RVN. If a fix for the bug is also submitted in a pull request then the reward would be bumped to 150,000 RVN. RVN funds awarded will be sent to the Ravencoin address provided to us through Github by the issue reporter.
+A panel of five members will evaluate and approve bug reports submitted through GitHub issues. The submitted issues that are found to be a critical consensus or chain forking defect will be eligible to receive 100,000 RVN. If a complete fix for the bug is also submitted in a pull request then the reward would be bumped to 150,000 RVN. RVN funds awarded will be sent to the Ravencoin address provided to us through Github by the issue reporter.
 
 The first to report a specific bug which is then approved by the panel receives the award. Awards for defects found will continue to be provided until the end of November or until the Bounty funds are exhausted. We're really focused on looking for those big, nasty, chain-splitting, database-corrupting type of bugs right now. 
 
