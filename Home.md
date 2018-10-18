@@ -14,6 +14,7 @@ Please report minor issues too but they won't be eligible for the bounty.
 
 For bugs that may impact mainnet after assets have activated, please either encrypt the issue with Tron's PGP key, or direct message Chatturga on Discord or Telegram.
 
+```
 Awards
 Hans-Schmidt   Vuln- Halt block production #390   100,000 RVN 
 Address Paid: TBD 
@@ -23,4 +24,4 @@ Address Paid: TBD
 
 Scotty0448     Asset Qty > 1  #281                100,000 RVN 
 Address Paid: TBD 
-
+```
