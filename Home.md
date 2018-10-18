@@ -11,3 +11,16 @@ A panel of five members will evaluate and approve bug reports submitted through 
 The first to report a specific bug which is then approved by the panel receives the award. Awards for defects found will continue to be provided until the end of November or until the Bounty funds are exhausted. We're really focused on looking for those big, nasty, chain-splitting, database-corrupting type of bugs right now. 
 
 Please report minor issues too but they won't be eligible for the bounty.
+
+For bugs that may impact mainnet after assets have activated, please either encrypt the issue with Tron's PGP key, or direct message Chatturga on Discord or Telegram.
+
+Awards
+Hans-Schmidt   Vuln- Halt block production #390   100,000 RVN 
+Address Paid: TBD 
+
+Hans-Schmidt   Asset Vulns #362                   100,000 RVN  
+Address Paid: TBD 
+
+Scotty0448     Asset Qty > 1  #281                100,000 RVN 
+Address Paid: TBD 
+
