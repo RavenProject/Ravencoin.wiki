@@ -12,7 +12,7 @@ The first to report a specific bug which is then approved by the panel receives 
 
 Please report minor issues too but they won't be eligible for the bounty.
 
-For bugs that may impact mainnet after assets have activated, please either encrypt the issue with [Tron's PGP Public Key](https://github.com/RavenProject/Ravencoin/wiki/PGP-(GPG)-Public-Key-for-Tron-Black-(lead-dev-Ravencoin)), or direct message Chatturga on Discord or Telegram.
+For bugs that may impact mainnet after assets have activated, please either encrypt the issue with [Tron's PGP Public Key](https://github.com/RavenProject/Ravencoin/wiki/PGP-(GPG)-Public-Key-for-Tron-Black-(lead-dev-Ravencoin)), or direct message @Chatturga#4827 on Discord or Telegram.
 
 ```
 Awards
