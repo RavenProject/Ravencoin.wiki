@@ -17,10 +17,10 @@ For bugs that may impact mainnet after assets have activated, please either encr
 ```
 Awards
 Hans-Schmidt   Vuln- Halt block production #390   100,000 RVN 
-Address Paid: TBD 
+Address Paid: RMvTns1DuCTtEAhawNn8EYHBL9ANFPBxgr 
 
 Hans-Schmidt   Asset Vulns #362                   100,000 RVN  
-Address Paid: TBD 
+Address Paid: RMvTns1DuCTtEAhawNn8EYHBL9ANFPBxgr 
 
 Scotty0448     Asset Qty > 1  #281                100,000 RVN 
 Address Paid: RPvLEAr9i1aoGy7VpmqLiBXD9f8Pb785Wr (to be paid)
