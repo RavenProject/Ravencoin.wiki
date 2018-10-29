@@ -24,8 +24,8 @@ Hans-Schmidt   Asset Vulns #362                   100,000 RVN
 Address Paid: RMvTns1DuCTtEAhawNn8EYHBL9ANFPBxgr (to be paid)
 
 Scotty0448     Asset Qty > 1  #281                100,000 RVN 
-Address Paid: RPvLEAr9i1aoGy7VpmqLiBXD9f8Pb785Wr (paid)
+Address Paid: RPvLEAr9i1aoGy7VpmqLiBXD9f8Pb785Wr (paid txid: 28c73331a0fcdd8c9bf73977c2b6a6b848a5c9b3662b02d98a9f91d0cfd4166e)
 
 Scotty0448     Duplicate Unique IDs Issued #400   100,000 RVN 
-Address Paid: RDqDE5FzfVMqVutkhXFkwBqjRi1KfBkezt (paid)
+Address Paid: RDqDE5FzfVMqVutkhXFkwBqjRi1KfBkezt (paid txid: 0435d7215a84df32fb1fc0cee24be7adbe5800805506044e03ec8b8d35e58b66)
 ```
