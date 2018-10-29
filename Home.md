@@ -14,18 +14,10 @@ Please report minor issues too but they won't be eligible for the bounty.
 
 For bugs that may impact mainnet after assets have activated, please either encrypt the issue with [Tron's PGP Public Key](https://github.com/RavenProject/Ravencoin/wiki/PGP-(GPG)-Public-Key-for-Tron-Black-(lead-dev-Ravencoin)), or direct message @Chatturga#4827 on Discord or Telegram.
 
-```
-Awards
-
-Hans-Schmidt   Vuln- Halt block production #390   100,000 RVN 
-Address Paid: RMvTns1DuCTtEAhawNn8EYHBL9ANFPBxgr (to be paid)
-
-Hans-Schmidt   Asset Vulns #362                   100,000 RVN  
-Address Paid: RMvTns1DuCTtEAhawNn8EYHBL9ANFPBxgr (to be paid)
-
-Scotty0448     Asset Qty > 1  #281                100,000 RVN 
-Address Paid: RPvLEAr9i1aoGy7VpmqLiBXD9f8Pb785Wr (paid txid: [28c73331a0fcdd8c9bf73977c2b6a6b848a5c9b3662b02d98a9f91d0cfd4166e](https://ravencoin.network/tx/28c73331a0fcdd8c9bf73977c2b6a6b848a5c9b3662b02d98a9f91d0cfd4166e))
-
-Scotty0448     Duplicate Unique IDs Issued #400   100,000 RVN 
-Address Paid: RDqDE5FzfVMqVutkhXFkwBqjRi1KfBkezt (paid txid: [0435d7215a84df32fb1fc0cee24be7adbe5800805506044e03ec8b8d35e58b66](https://ravencoin.network/tx/0435d7215a84df32fb1fc0cee24be7adbe5800805506044e03ec8b8d35e58b66))
-```
+## Awards
+|Reporter|Issue ID|Address|TXID|Amount|Status|
+|:---:|:---:|:---:|:---:|:---:|:---:|
+|Hans-Schmidt|[362](https://github.com/RavenProject/Ravencoin/issues/362)|RMvTns1DuCTtEAhawNn8EYHBL9ANFPBxgr|   |100,000 RVN|unpaid|
+|Hans-Schmidt|[390](https://github.com/RavenProject/Ravencoin/issues/390)|RMvTns1DuCTtEAhawNn8EYHBL9ANFPBxgr|   |100,000 RVN|unpaid|
+|Scotty0448|[281](https://github.com/RavenProject/Ravencoin/issues/281)|RPvLEAr9i1aoGy7VpmqLiBXD9f8Pb785Wr|[28c73331...](https://ravencoin.network/tx/28c73331a0fcdd8c9bf73977c2b6a6b848a5c9b3662b02d98a9f91d0cfd4166e)|100,000 RVN|**paid**|
+|Scotty0448|[400](https://github.com/RavenProject/Ravencoin/issues/400)|RDqDE5FzfVMqVutkhXFkwBqjRi1KfBkezt|[0435d721...](https://ravencoin.network/tx/0435d7215a84df32fb1fc0cee24be7adbe5800805506044e03ec8b8d35e58b66)|100,000 RVN|**paid**|
