@@ -1,18 +1,13 @@
-# Welcome to the Ravencoin 2.1.1 bug bounty!
+# Welcome to Ravencoin Wiki
 
-In case you haven't heard, Ravencoin 2.1.1 is the big release. 
+# We will be having a new bug bounty program for the release of restricted assets. More info will be added about this soon. 
 
-The Asset Protocol is implemented and awaits activation. As a community let's hammer on this thing and make sure it's ready for the Big Day!
+For bugs that may impact mainnet, please either encrypt the issue with 
+[Blondfrogs PGP Public Key](https://github.com/RavenProject/Ravencoin/wiki/PGP-Key---Blondfrogs),
+[Tron's PGP Public Key](https://github.com/RavenProject/Ravencoin/wiki/PGP-(GPG)-Public-Key-for-Tron-Black-(lead-dev-Ravencoin)),
+or direct message **@blondfrogs#8615** on Discord.
 
-Medici Ventures is dedicated to the success of this release and is offering a Bug Bounty for the discovery of eligible defects. 
-
-A panel of five members will evaluate and approve bug reports submitted through GitHub issues. The submitted issues that are found to be a critical consensus or chain forking defect will be eligible to receive **100,000 RVN**. If a complete fix for the bug is also submitted in a pull request then the reward would be bumped to **150,000 RVN**. RVN funds awarded will be sent to the Ravencoin address provided to us through Github by the issue reporter.
-
-The first to report a specific bug which is then approved by the panel receives the award. Awards for defects found will continue to be provided until the end of November or until the Bounty funds are exhausted. We're really focused on looking for those big, nasty, chain-splitting, database-corrupting type of bugs right now. 
-
-Please report minor issues too but they won't be eligible for the bounty.
-
-For bugs that may impact mainnet after assets have activated, please either encrypt the issue with [Tron's PGP Public Key](https://github.com/RavenProject/Ravencoin/wiki/PGP-(GPG)-Public-Key-for-Tron-Black-(lead-dev-Ravencoin)), or direct message **@Chatturga#4827** on Discord or Telegram.
+# Ravencoin 2.1.1 bug bounty payouts
 
 ## Awards
 |Reporter|Issue ID|Address|TXID|Status|
