@@ -1,6 +1,6 @@
 # Welcome to Ravencoin Wiki
 
-# We will be having a new bug bounty program for the release of restricted assets. More info will be added about this soon. 
+We will be having a new bug bounty program for the release of restricted assets. More info will be added about this soon. 
 
 For bugs that may impact mainnet, please either encrypt the issue with 
 [Blondfrogs PGP Public Key](https://github.com/RavenProject/Ravencoin/wiki/PGP-Key---Blondfrogs),
