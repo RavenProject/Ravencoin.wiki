@@ -7,7 +7,7 @@ Find the testnet v3.2.1 build here:
 
 This bug bounty is open to everyone.
 
-The **rules** for the bug bounty are as follows:
+## Bug Bounty Rules 
 
 1. Only consensus breaking bugs are valid for payouts. 
 2. You must use the Ravencoin build v3.2.1 or later
