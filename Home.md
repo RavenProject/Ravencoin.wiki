@@ -23,7 +23,7 @@ All RVN donated to this address will be used for the bug bounty program. If fund
 10. The bug bounty starts on November 19th, 2019
 11. The bug bounty ends on December 19th, 2019
 
-We are starting with the amount of 322,000 RVN (donated by Medici Ventures)
+We are starting with the amount of 322,000 RVN (donated by Medici Ventures).
 Each consensus bug will be paid out 30,000 RVN.
 An additional 15,000 RVN will be given if the fix is include with the bug submission
 
