@@ -5,8 +5,6 @@
 We are starting a bug bounty program for the new features currently on the Ravencoin testnet. 
 Find the testnet v3.2.1 build here: 
 
-This bug bounty is open to everyone.
-
 We have setup a Donation Address: **RXt4BGZvtvp63gGrN3ddY6BkUiMdJVSGUd**
 
 All RVN donated to this address will be used for the bug bounty program. If funds are donated to the address the bug bounty program will continue to run until all donated funds are paid out.
