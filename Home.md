@@ -1,11 +1,47 @@
 # Welcome to Ravencoin Wiki
 
-We will be having a new bug bounty program for the release of restricted assets. More info will be added about this soon. 
+Bug Bounty Restricted Assets (Nov 19th, 2019)
+
+We are starting a bug bounty program for the new features currently on the Ravencoin testnet. 
+Find the testnet build here: 
+
+This bug bounty is open to everyone.
+
+The rules for the bug bounty are as follows:
+1. Only consensus breaking bugs are valid for payouts. 
+2. You must use the Ravencoin build v3.2.1
+3. You must be using the testnet network
+4. All bugs must be reproducible by the developers
+5. If you are submitting a bug that can impact mainnet. You must send it to the developers encrypted with PGP.
+6. All bugs must have a list of steps taken or code changed to allow the bug onto the network.
+7. Each bug submission must include a Ravencoin address to be used for payment
+9. The bug bounty starts on November 19th, 2019
+9. The bug bounty ends on December 19th, 2019
+10. Payment will be made as soon as the bug is verified and a fix has been deployed.
+
+We are starting with the amount of 322,000 RVN (donated by Medici Ventures)
+Each consensus bug will be paid out 30,000 RVN 
+An additional 15,000 RVN will be given if the fix is include with the bug submission
+
+The bug bounty payouts will be paid out in order of there submissions until funds are gone or the bug bounty program ends
+
+If during the bug bounty, the remaining funds are less than 35,000 and a valid bug is submitted. The remaining balance will be paid out. 
+
+We will be having a new bug bounty program for the release of restricted assets
 
 For bugs that may impact mainnet, please either encrypt the issue with 
 [Blondfrogs PGP Public Key](https://github.com/RavenProject/Ravencoin/wiki/PGP-Key---Blondfrogs),
 [Tron's PGP Public Key](https://github.com/RavenProject/Ravencoin/wiki/PGP-(GPG)-Public-Key-for-Tron-Black-(lead-dev-Ravencoin)),
 or direct message **@blondfrogs#8615** on Discord.
+
+# Ravencoin 3.2.1 bug bounty
+
+## Awards 
+|Traysi|TDB|TDB|TDB|**not paid**|
+|Traysi|TDB|TDB|TDB|**not paid**|
+|Under|TDB|TDB|TDB|**not paid**|
+|Under|TDB|TDB|TDB|**not paid**|
+
 
 # Ravencoin 2.1.1 bug bounty payouts
 
