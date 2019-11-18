@@ -1,13 +1,13 @@
 # Welcome to Ravencoin Wiki
 
-Bug Bounty Restricted Assets (Nov 19th, 2019)
+**Bug Bounty Restricted Assets (Nov 19th, 2019)**
 
 We are starting a bug bounty program for the new features currently on the Ravencoin testnet. 
 Find the testnet build here: 
 
 This bug bounty is open to everyone.
 
-The rules for the bug bounty are as follows:
+The **rules** for the bug bounty are as follows:
 1. Only consensus breaking bugs are valid for payouts. 
 2. You must use the Ravencoin build v3.2.1
 3. You must be using the testnet network
