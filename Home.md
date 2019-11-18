@@ -20,7 +20,7 @@ The **rules** for the bug bounty are as follows:
 10. Payment will be made as soon as the bug is verified and a fix has been deployed.
 
 We are starting with the amount of 322,000 RVN (donated by Medici Ventures)
-Each consensus bug will be paid out 30,000 RVN 
+Each consensus bug will be paid out 30,000 RVN.
 An additional 15,000 RVN will be given if the fix is include with the bug submission
 
 The bug bounty payouts will be paid out in order of there submissions until funds are gone or the bug bounty program ends
