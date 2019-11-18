@@ -37,6 +37,8 @@ or direct message **@blondfrogs#8615** on Discord.
 # Ravencoin 3.2.1 bug bounty
 
 ## Awards 
+|Reporter|Issue ID|Address|TXID|Status|
+|:---:|:---:|:---:|:---:|:---:|
 |Traysi|TDB|TDB|TDB|**not paid**|
 |Traysi|TDB|TDB|TDB|**not paid**|
 |Under|TDB|TDB|TDB|**not paid**|
