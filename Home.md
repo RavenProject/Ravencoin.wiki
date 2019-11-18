@@ -7,6 +7,10 @@ Find the testnet v3.2.1 build here:
 
 This bug bounty is open to everyone.
 
+We have setup a Donation Address: **RXt4BGZvtvp63gGrN3ddY6BkUiMdJVSGUd**
+
+All RVN donated to this address will be used for the bug bounty program. If funds are donated to the address the bug bounty program will continue to run until all donated funds are paid out.
+
 ## Bug Bounty Rules 
 
 1. Only consensus breaking bugs are valid for payouts. 
@@ -24,10 +28,6 @@ This bug bounty is open to everyone.
 We are starting with the amount of 322,000 RVN (donated by Medici Ventures)
 Each consensus bug will be paid out 30,000 RVN.
 An additional 15,000 RVN will be given if the fix is include with the bug submission
-
-We have setup a Donation Address: **RXt4BGZvtvp63gGrN3ddY6BkUiMdJVSGUd**
-
-All RVN donated to this address will be used for the bug bounty program. If funds are donated to the address the bug bounty program will continue to run until all donated funds are paid out.
 
 The bug bounty payouts will be paid out in order of there submissions until funds are gone or the bug bounty program ends
 
