@@ -25,7 +25,7 @@ An additional 15,000 RVN will be given if the fix is include with the bug submis
 
 The bug bounty payouts will be paid out in order of there submissions until funds are gone or the bug bounty program ends
 
-If during the bug bounty, the remaining funds are less than 35,000 and a valid bug is submitted. The remaining balance will be paid out. 
+If during the bug bounty, the remaining funds are less than 30,000 and a valid bug is submitted. The remaining funds will be paid instead of the 30,000. 
 
 We will be having a new bug bounty program for the release of restricted assets
 
