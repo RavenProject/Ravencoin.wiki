@@ -23,6 +23,10 @@ We are starting with the amount of 322,000 RVN (donated by Medici Ventures)
 Each consensus bug will be paid out 30,000 RVN.
 An additional 15,000 RVN will be given if the fix is include with the bug submission
 
+We have setup a Donation Address: RVEbYFscgCVTfZS9Fy3BeMHEzRxrZ9yFPa
+
+All RVN donated to this address will be used for the bug bounty program. If funds are donated to the address the bug bounty program will continue to run until all donated funds are paid out. 
+
 The bug bounty payouts will be paid out in order of there submissions until funds are gone or the bug bounty program ends
 
 If during the bug bounty, the remaining funds are less than 30,000 and a valid bug is submitted. The remaining funds will be paid instead of the 30,000. 
