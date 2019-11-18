@@ -1,6 +1,6 @@
 # Welcome to Ravencoin Wiki
 
-**Bug Bounty Restricted Assets (Nov 19th, 2019)**
+## Bug Bounty Restricted Assets (Nov 19th, 2019)
 
 We are starting a bug bounty program for the new features currently on the Ravencoin testnet. 
 Find the testnet v3.2.1 build here: 
