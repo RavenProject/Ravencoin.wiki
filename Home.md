@@ -12,13 +12,14 @@ The **rules** for the bug bounty are as follows:
 1. Only consensus breaking bugs are valid for payouts. 
 2. You must use the Ravencoin build v3.2.1 or later
 3. You must be using the testnet network
-4. All bugs must be reproducible by the developers
-5. If you are submitting a bug that can impact mainnet. You must send it to the developers encrypted with PGP.
-6. All bugs must have a list of steps taken or code changed to allow the bug onto the network.
-7. Each bug submission must include a Ravencoin address to be used for payment
-8. Payment will be made as soon as the bug is verified and a fix has been deployed.
-9. The bug bounty starts on November 19th, 2019
-10. The bug bounty ends on December 19th, 2019
+4. If multiple bugs are submitted that correlate to the same cause in the code. Only the first bug submission will be paid. 
+5. All bugs must be reproducible by the developers
+6. If you are submitting a bug that can impact mainnet. You must send it to the developers encrypted with PGP.
+7. All bugs must have a list of steps taken or code changed to allow the bug onto the network.
+8. Each bug submission must include a Ravencoin address to be used for payment
+9. Payment will be made as soon as the bug is verified and a fix has been deployed.
+10. The bug bounty starts on November 19th, 2019
+11. The bug bounty ends on December 19th, 2019
 
 We are starting with the amount of 322,000 RVN (donated by Medici Ventures)
 Each consensus bug will be paid out 30,000 RVN.
