@@ -3,7 +3,8 @@
 ## Bug Bounty Restricted Assets (Nov 19th, 2019)
 
 We are starting a bug bounty program for the new features currently on the Ravencoin testnet. 
-Find the testnet v3.2.1 build here: 
+Find the testnet v3.2.1 build here: https://raven-nightly-builds.ravencoin.org/ (commit hash: d465edb3d3aeb20f5192dbd42c3ab91acdfee4ce)
+If you are submitting bugs and would like to build the code, you must start at commit d465edb3d3aeb20f5192dbd42c3ab91acdfee4ce, which is on the develop branch
 
 We have setup a Donation Address: **RXt4BGZvtvp63gGrN3ddY6BkUiMdJVSGUd**
 
