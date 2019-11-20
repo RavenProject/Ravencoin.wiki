@@ -4,6 +4,7 @@
 
 We are starting a bug bounty program for the new features currently on the Ravencoin testnet. 
 Find the testnet v3.2.1 build in the Testnet7 folder here: https://raven-nightly-builds.ravencoin.org/ 
+
 (commit hash: d465edb3d3aeb20f5192dbd42c3ab91acdfee4ce)
 
 If you are building your own code, you must be using code from the Head of the develop branch
