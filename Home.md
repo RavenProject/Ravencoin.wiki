@@ -36,9 +36,8 @@ The bug bounty payouts will be paid out in order of there submissions until fund
 If during the bug bounty, the remaining funds are less than 30,000 and a valid bug is submitted. The remaining funds will be paid instead of the 30,000. 
 
 For bugs that may impact mainnet, please either encrypt the issue with 
-[Blondfrogs PGP Public Key](https://github.com/RavenProject/Ravencoin/wiki/PGP-Key---Blondfrogs),
-[Tron's PGP Public Key](https://github.com/RavenProject/Ravencoin/wiki/PGP-(GPG)-Public-Key-for-Tron-Black-(lead-dev-Ravencoin)),
-or direct message **@blondfrogs#8615** on Discord.
+[Tron's PGP Public Key](https://github.com/RavenProject/Ravencoin/wiki/PGP-(GPG)-Public-Key-for-Tron-Black-(lead-dev-Ravencoin)), or [Spyder46n2 PGP Public Key](https://github.com/RavenProject/Ravencoin/wiki/PGP-Key-spyder46n2),
+optionally you can direct message **@Tron#2687** or **@SpyderDev#3396** on the Ravencoin Community Discord.
 
 # Ravencoin 3.2.1 bug bounty
 
